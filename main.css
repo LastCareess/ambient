@@ -1,0 +1,29 @@
+body {
+  background-color: cornsilk;
+}
+
+h1,
+h2,
+p {
+  font-family: "Rubik Spray Paint";
+  font-weight: 100;
+}
+
+.rubik-spray-paint-regular {
+  font-family: "Rubik Spray Paint", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.flex-guitars {
+  display: flex;
+  align-items: center;
+  border-radius: 20px;
+  flex-wrap: wrap;
+  gap:20px
+}
+
+.flex-guitar-object img{
+  border-radius: 20px;
+  display: flex;
+}
